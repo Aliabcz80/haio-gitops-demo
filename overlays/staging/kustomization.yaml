@@ -3,3 +3,9 @@ kind: Kustomization
 namespace: web-staging
 resources:
   - ../../base
+replicas:
+  - name: web
+    count: 1
+images:
+  - name: docker.arvancloud.ir/library/nginx
+    newTag: 1.30.1-alpine
