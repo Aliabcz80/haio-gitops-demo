@@ -3,3 +3,6 @@ kind: Kustomization
 namespace: web-staging
 resources:
   - ../../base
+replicas:
+  - name: web
+    count: 2
