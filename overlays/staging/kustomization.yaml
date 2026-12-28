@@ -8,4 +8,4 @@ replicas:
     count: 1
 images:
   - name: docker.arvancloud.ir/library/nginx
-    newTag: X
+    newTag: 1.31.6-alpine
